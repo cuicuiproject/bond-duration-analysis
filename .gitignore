@@ -1,0 +1,9 @@
+# 历史备份 / 迭代快照（不纳入版本管理）
+*_backup.html
+*_pre_*.html
+_shot_*.png
+
+# 系统及编辑器临时文件
+Thumbs.db
+.DS_Store
+*.tmp
